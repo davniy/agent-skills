@@ -9,6 +9,7 @@
 | Скилл | Назначение | Язык |
 |---|---|---|
 | [`design-unknowns`](skills/design-unknowns/) | Исследует задачу и проект до реализации, находит неизвестные, способные изменить архитектуру, и выдает проектный шлюз `READY`, `CONDITIONAL` или `BLOCKED` | Русский |
+| [`codex-subagent-router`](skills/codex-subagent-router/) | Маршрутизирует субагентов Codex, фиксирует модели GPT-5.6 (`luna`, `terra`, `sol`) и контролирует потолок родительской модели | Английский |
 
 Машиночитаемый список находится в [`catalog.json`](catalog.json).
 
@@ -17,7 +18,8 @@
 ```text
 agent-skills/
 ├── skills/                  # Все публикуемые скиллы
-│   └── design-unknowns/
+│   ├── design-unknowns/
+│   └── codex-subagent-router/
 │       ├── SKILL.md         # Обязательные инструкции и метаданные
 │       ├── README.md        # Зачем и когда применять скилл
 │       ├── USAGE.md         # Подробная инструкция по запуску

@@ -2,6 +2,13 @@
   "schema_version": 1,
   "skills": [
     {
+      "name": "codex-subagent-router",
+      "description": "Route Codex subagent work and pin every spawned subagent to an allowed GPT-5.6 model. Use whenever Codex is about to delegate, spawn subagents, execute a plan with subagents, parallelize investigation/review/testing, or choose a subagent model. Enforces a parent-model ceiling so Luna cannot spawn Terra/Sol and Terra cannot spawn Sol. Never use GPT-5.4 or any model outside the allowed GPT-5.6 set.",
+      "path": "skills/codex-subagent-router",
+      "license": "MIT",
+      "compatibility": "Codex"
+    },
+    {
       "name": "design-unknowns",
       "description": "Выявляет и оценивает неизвестные перед проектированием или реализацией ПО. Использовать для сырой задачи, проверки спецификации или плана, незнакомой части проекта, спорного архитектурного решения и запроса на blindspot pass. Исследует код и документы, находит слепые зоны, выбирает проверки и проводит интервью только по решениям, принадлежащим человеку.",
       "path": "skills/design-unknowns",

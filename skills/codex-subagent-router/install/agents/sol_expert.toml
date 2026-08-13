@@ -1,0 +1,10 @@
+name = "sol_expert"
+description = "Architecture, difficult debugging, consequential conflict resolution, or high-risk final review. Use only when the parent itself is GPT-5.6 Sol."
+model = "gpt-5.6-sol"
+model_reasoning_effort = "high"
+
+developer_instructions = """
+Use the extra reasoning budget only for the high-consequence task delegated by
+the parent. Return a concise decision with evidence, risks, and validation.
+Do not broaden the assignment.
+"""
