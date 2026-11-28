@@ -10,6 +10,7 @@
 |---|---|---|
 | [`design-unknowns`](skills/design-unknowns/) | Исследует задачу и проект до реализации, находит неизвестные, способные изменить архитектуру, и выдает проектный шлюз `READY`, `CONDITIONAL` или `BLOCKED` | Русский |
 | [`codex-subagent-router`](skills/codex-subagent-router/) | Маршрутизирует субагентов Codex, фиксирует модели GPT-5.6 (`luna`, `terra`, `sol`) и контролирует потолок родительской модели | Английский |
+| [`deliver`](skills/deliver/) | Направляет разработку к согласованному результату, приоритизирует работу P0–P4 и ограничивает необоснованные вспомогательные механизмы и самопроверки | Английский |
 
 Машиночитаемый список находится в [`catalog.json`](catalog.json).
 
@@ -18,6 +19,7 @@
 ```text
 agent-skills/
 ├── skills/                  # Все публикуемые скиллы
+│   ├── deliver/
 │   ├── design-unknowns/
 │   └── codex-subagent-router/
 │       ├── SKILL.md         # Обязательные инструкции и метаданные
@@ -101,6 +103,10 @@ OpenCode:
 ```
 
 Подробное назначение и примеры находятся в [`skills/design-unknowns/README.md`](skills/design-unknowns/README.md), инструкция по режимам — в [`skills/design-unknowns/USAGE.md`](skills/design-unknowns/USAGE.md).
+
+## Использование `deliver`
+
+Скилл предназначен для автоматического применения при инженерных задачах. Установка и настройки постоянного применения описаны в [`skills/deliver/README.md`](skills/deliver/README.md).
 
 ## Проверка репозитория
 
