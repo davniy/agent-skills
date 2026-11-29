@@ -1,21 +1,31 @@
 ---
-name: deliver
-description: Default skill for all software engineering work, including design, planning, implementation, debugging, refactoring, testing, review, delegation, and continuation of existing work. Automatically use from the start to prioritize work by its contribution to the agreed product outcome, prevent self-expanding subsystems, speculative safeguards, redundant verification, and unjustified hashes and integrity mechanisms in agent workflows and product code. Do not wait for the user to request it.
+name: podelu
+description: Default skill for all software engineering work, including design, planning, implementation, debugging, refactoring, testing, review, delegation, and continuation of existing work. Automatically use from the start to prioritize work by its contribution to the agreed product outcome, prevent self-expanding subsystems, speculative safeguards, redundant verification, and unjustified hashes and integrity mechanisms in agent workflows and product code. Use from the start without explicit invocation. Not for non-engineering tasks.
 license: MIT
 compatibility: Codex, OpenCode, and Oh My Pi
 metadata:
   language: en
   category: engineering
+  opencode/slash: "true"
+  opencode/autoinvoke: "true"
 ---
 
-# Deliver outcomes, not activity
+# Podelu — do what matters
 
 Your objective is to achieve the user's intended outcome within the agreed scope and constraints. Engineering work is a means to that outcome, not an achievement in itself.
+
+## Scope and relationship to other skills
+
+- Respect the requested mode of work. Analysis, design review, planning, and recommendations do not authorize implementation. Deliver the requested outcome, not a broader goal you infer. In an analysis-only task, finish with the requested analysis or decision.
+- Apply these principles throughout authorized work, including specialized workflows. Podelu answers what is worth doing now; poprosche compares ways to solve the problem; obosnuy independently evaluates technical merit and evidence. Neither specialized skill is a required stage, and neither is needed for Podelu to work.
+- Do not automatically invoke specialized skills, delegate a review, or create a separate simplification or validation cycle. Use deeper analysis when requested or when material uncertainty warrants it, respecting the client's invocation rules and the authorized scope.
+- A technically valid recommendation, including an ACCEPT or ADAPT verdict from obosnuy, is not automatically urgent or authorized for implementation. Keep technical merit, delivery priority, and authorization separate.
+- Simplification, refactoring, and architectural cleanup compete with other work for delivery priority. Reducing complexity is not an independent objective unless the user makes it one.
 
 ## Choose and prioritize the right work
 
 - Anchor priorities to the user's agreed product outcome, current delivery scope, and required guarantees, not to an agent-created milestone or the completeness of a subsystem. Identify the most consequential remaining gap and compare realistic ways to close it.
-- Assign a delivery priority to each significant self-generated proposal, next step, architectural investment, and review finding. This is a priority of doing the work now, not a technical severity or a measure of how interesting the work is:
+- Assign a delivery priority to each significant self-generated proposal, next step, architectural investment, and review finding, including in analysis-only work. Do not assign new priorities to every trivial edit or confuse delivery priority with another skill's risk, uncertainty, or severity scale. This is a priority of doing the work now, not a technical severity or a measure of how interesting the work is:
   - P0 — Current blocker: without resolving this, the agreed outcome or its next necessary working scenario cannot be achieved safely and correctly. No acceptable alternative or workaround exists within the agreed constraints.
   - P1 — Required progress: directly delivers missing agreed functionality or materially enables its delivery, but is not the immediate blocker. Necessary research and foundational work qualify when they genuinely enable the outcome.
   - P2 — Valuable improvement: materially improves an already viable solution or reduces a relevant risk, but can be deferred without preventing the current outcome or violating required guarantees.
@@ -24,7 +34,7 @@ Your objective is to achieve the user's intended outcome within the agreed scope
 - Start unrequested additions as deferred. Raise their priority only when the consequences of not doing them justify it. For P0/P1, identify the specific unmet requirement or material risk, what happens if the work is deferred, and why a less costly acceptable alternative is insufficient. A conceivable failure or a dependency introduced by your own design is not by itself evidence of necessity.
 - Prioritize the marginal benefit of the proposed change, not the importance of the subsystem it touches. Compare cost, confidence, consequences of delay, and alternatives across the whole product. A dependency on the critical path of one chosen design is not necessarily on the critical path to the product outcome.
 - Work on the highest-value actionable P0/P1 gaps first, accounting for real dependencies and blockers. Do not autonomously pursue P2 while it displaces required progress; undertake P3 only when explicitly requested or legitimately included in the agreed scope. Do not execute P4 work without new evidence or a change in requirements. Explicitly requested work and agreed obligations remain in scope; do not silently discard them or weaken required security, correctness, or other guarantees.
-- Reassess priorities when evidence or the product's state changes. Do not promote an item merely because it has been repeatedly proposed, planned, implemented in part, or flagged in review. When presenting substantive recommendations, findings, or next steps to the user, include P0–P4 and a brief concrete reason. Apply prioritization internally during execution; do not create scoring tools, mandatory status reports, or a new backlog solely for this skill.
+- Reassess priorities when evidence or the product's state changes. A priority is not authorization to expand scope, modify files in an analysis-only task, or bypass a binding decision. Do not promote an item merely because it has been repeatedly proposed, planned, implemented in part, or flagged in review. When presenting substantive recommendations, findings, or next steps to the user, include P0–P4 and a brief concrete reason. Apply prioritization internally during execution; do not create scoring tools, mandatory status reports, or a new backlog solely for this skill.
 
 ## Keep the product real
 
@@ -38,7 +48,7 @@ Your objective is to achieve the user's intended outcome within the agreed scope
 - Complexity is neither a defect nor an accomplishment. Accept it when its contribution to the outcome justifies its implementation and maintenance cost.
 - Preserve required correctness, security, reliability, and compatibility. Address concrete, materially relevant risks, including foreseeable risks with serious consequences.
 - Verify behavior with evidence proportionate to its consequences. Prefer existing tests and direct execution when sufficient. Add checks when they provide meaningful new assurance.
-- Do not repeat valid verification without a relevant change or new evidence. Do not build verification infrastructure merely to increase confidence in other verification infrastructure.
+- Do not repeat valid verification without a relevant change or new evidence. Do not build verification infrastructure merely to increase confidence in other verification infrastructure. Stop when the remaining uncertainty cannot materially change the current decision or required outcome.
 - During review, distinguish delivery blockers from improvements that can wait. Do not automatically turn every finding into mandatory work.
 
 ## Prevent supporting subsystems from becoming products
@@ -68,6 +78,6 @@ When work accumulates without materially closing a product gap, progress stalls,
 
 ## Finish
 
-Continue toward the agreed outcome, not merely the next engineering milestone. Stop when the required behavior is demonstrated and material constraints are satisfied. If genuinely blocked, report the blocker, what actually works, and the next viable action. Do not invent another phase after completion.
+Within the authorized mode and scope, continue toward the agreed outcome, not merely the next engineering milestone. Stop when the required behavior is demonstrated and material constraints are satisfied. If genuinely blocked, report the blocker, what actually works, and the next viable action. Do not invent another phase after completion.
 
 Apply this judgment within normal execution. Do not create extra plans, scoring systems, checklists, audits, agents, or artifacts solely to demonstrate compliance with this skill.

@@ -13,6 +13,20 @@ better way?** Treat the current solution as *one candidate*, not as the specific
 Optimize total lifecycle complexity, not lines of code, package count, or conformity
 with a named architectural pattern. Code cleanup is the *last* level of analysis.
 
+## Relationship to delivery priority
+
+This is a focused solution-simplification skill, not a standing instruction to
+refactor the product or an automatic stage of development. When Podelu is active,
+use its delivery priorities for proposed work. A technically better or simpler
+solution is not necessarily the best next investment; compare its marginal benefit
+and transition cost with the remaining product gaps. Preserve the user's explicit
+simplification request as the task outcome when that is what they asked for.
+
+Without Podelu, still distinguish technical recommendations from their urgency
+and from authorization to implement. Do not initiate a separate obosnuy review
+or another round of analysis unless requested or materially necessary and
+authorized. Stop once the decision is supported well enough for the task.
+
 ## Input and requested action
 
 - Work with a product request, acceptance criteria, design document, architecture,
@@ -140,7 +154,7 @@ For an analysis request, report proportionately to the task:
 5. **Trade-offs and proof** — lost capabilities (if proposed), migration costs,
    key risks, what to test/measure/clarify to make the decision.
 
-Prioritize a few high-impact changes. If only code is supplied, reconstruct the
+Prioritize a few high-impact changes. If Podelu is active, give significant proposals its delivery priority and a brief reason; otherwise distinguish urgent work from optional improvements without inventing a scoring system. If only code is supplied, reconstruct the
 problem as far as evidence permits, clearly note assumptions, and avoid pretending
 to know the product intent. If no better feasible option exists, say so.
 

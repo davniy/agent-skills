@@ -9,13 +9,6 @@
       "compatibility": "Codex"
     },
     {
-      "name": "deliver",
-      "description": "Default skill for all software engineering work, including design, planning, implementation, debugging, refactoring, testing, review, delegation, and continuation of existing work. Automatically use from the start to prioritize work by its contribution to the agreed product outcome, prevent self-expanding subsystems, speculative safeguards, redundant verification, and unjustified hashes and integrity mechanisms in agent workflows and product code. Do not wait for the user to request it.",
-      "path": "skills/deliver",
-      "license": "MIT",
-      "compatibility": "Codex, OpenCode, and Oh My Pi"
-    },
-    {
       "name": "design-unknowns",
       "description": "Выявляет и оценивает неизвестные перед проектированием или реализацией ПО. Использовать для сырой задачи, проверки спецификации или плана, незнакомой части проекта, спорного архитектурного решения и запроса на blindspot pass. Исследует код и документы, находит слепые зоны, выбирает проверки и проводит интервью только по решениям, принадлежащим человеку.",
       "path": "skills/design-unknowns",
@@ -28,6 +21,13 @@
       "path": "skills/obosnuy",
       "license": null,
       "compatibility": null
+    },
+    {
+      "name": "podelu",
+      "description": "Default skill for all software engineering work, including design, planning, implementation, debugging, refactoring, testing, review, delegation, and continuation of existing work. Automatically use from the start to prioritize work by its contribution to the agreed product outcome, prevent self-expanding subsystems, speculative safeguards, redundant verification, and unjustified hashes and integrity mechanisms in agent workflows and product code. Use from the start without explicit invocation. Not for non-engineering tasks.",
+      "path": "skills/podelu",
+      "license": "MIT",
+      "compatibility": "Codex, OpenCode, and Oh My Pi"
     },
     {
       "name": "poprosche",

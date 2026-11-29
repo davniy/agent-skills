@@ -17,6 +17,23 @@ Inspired by the verification-before-agreement principle of
 `obra/superpowers/receiving-code-review`; expanded from code review to
 requirements and solution design. Works without `poprosche` installed.
 
+## Relationship to delivery priority
+
+This is a focused independent technical assessment, not an automatic approval
+gate or a mandate to fix every accepted recommendation. ACCEPT and ADAPT
+establish technical merit, not delivery urgency or implementation authorization.
+REJECT and INVESTIGATE are likewise technical dispositions, not priority levels.
+
+When Podelu is active, report its delivery priority separately for significant
+proposals and findings. An accepted simplification may be P2 or P3 while
+missing product functionality is P0 or P1; an investigation is urgent only if
+its unresolved question materially blocks the agreed outcome or required
+guarantees. Without Podelu, still distinguish merit, urgency, and authorization.
+
+Do not automatically invoke poprosche, initiate another independent review,
+or demand proof that cannot change the current decision. Respect the user's
+requested review scope and stop when evidence is proportionate to the decision.
+
 ## Inputs and requested action
 
 - Input may be a requirements document, proposed design, competing architectures,
@@ -135,6 +152,8 @@ Start with the decision-critical summary:
    referencing requirements, facts, and counterexamples.
 4. **Recommended design** — what to keep, simplify, delete, or validate, and why.
 5. **Remaining uncertainty** — smallest high-value question or proof needed.
+
+If Podelu is active, attach its P0–P4 delivery priority and a brief reason to each significant actionable recommendation, separately from its verdict.
 
 Distinguish **"not proven unnecessary"** from **"proven necessary"**.
 Do not substitute a long Go code walkthrough for a solution-level argument.
