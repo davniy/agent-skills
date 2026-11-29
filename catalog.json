@@ -21,6 +21,20 @@
       "path": "skills/design-unknowns",
       "license": "MIT",
       "compatibility": "Codex and OpenCode"
+    },
+    {
+      "name": "obosnuy",
+      "description": "Critically evaluate architecture, requirements, design alternatives, code-review comments, or simplification recommendations. Reconstruct the problem and hard constraints, test both the existing and proposed solutions against them, challenge speculative requirements and unsupported claims, and accept, adapt, reject, or investigate feedback with evidence. Works before code exists; Go-aware when needed. Use for independent design review, defending or challenging technical decisions, and reviewing suggestions from poprosche or other reviewers.",
+      "path": "skills/obosnuy",
+      "license": null,
+      "compatibility": null
+    },
+    {
+      "name": "poprosche",
+      "description": "Challenge whether a proposed or implemented solution is the simplest reasonable way to satisfy the actual requirements. Reconstruct the problem, challenge assumptions, compare materially different approaches, remove unnecessary capabilities and architecture, then simplify code if useful. Works from a task, spec, design, ADR, or repository; especially useful for Go projects. Use for solution simplification, overengineering reviews, alternative designs, or requirements-first architecture reviews. For independent critique use obosnuy.",
+      "path": "skills/poprosche",
+      "license": null,
+      "compatibility": null
     }
   ]
 }
